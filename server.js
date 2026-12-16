@@ -42,7 +42,7 @@ app.post("/chat", async (req, res) => {
           "Authorization": `Bearer ${process.env.OPENAI_API_KEY}`
         },
         body: JSON.stringify({
-          model: "gpt-6.2-sol",
+          model: "gpt-4.1-mini",
           instructions: "You are ULTRON, a helpful AI assistant. Reply clearly and naturally.",
           input: message
         })
